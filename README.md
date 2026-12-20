@@ -1,7 +1,7 @@
 
-  <img src="universidad-de-alicante-10.png" alt="Logo UA" width="100" align="left" />
-  <img src="logo.png" alt="Logo MUIB" width="180" align="right" />
-<br clear="all" />
+<img src="logo.png" alt="Logo MUIB" width="180" align="right" />
+
+.
 
 # ¡Al plato! — Proyecto Unity Robótica 
 
@@ -10,6 +10,8 @@
 <p align="center">
   <img src="alplato.png" alt="Portada ¡Al plato!" width="700">
 </p>
+
+El repositorio contiene un pequeño vídeo (`AlPlato.mp4`) donde se muestra el funcionamiento del juego y el efecto del control de admitancia en los distintos niveles.
 
 ## Niveles de dificultad
 
