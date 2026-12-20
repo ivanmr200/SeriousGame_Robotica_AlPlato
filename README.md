@@ -1,8 +1,6 @@
-<p align="center">
+
   <img src="universidad-de-alicante-10.png" alt="Logo UA" width="170" align="left" />
-  <img src="logo.png" alt="Logo ¡Al Plato!" width="150" align="right" />
-  <img src="LOGO_MUIB.png" alt="Logo MUIB" width="240" />
-</p>
+  <img src="logo.png" alt="Logo MUIB" width="170" align="right" />
 <br clear="all" />
 
 # ¡Al plato! — Proyecto Unity Robótica 
