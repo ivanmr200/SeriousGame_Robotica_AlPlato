@@ -1,7 +1,7 @@
 
 <img src="logo.png" alt="Logo MUIB" width="180" align="right" />
-
-.
+<br>
+<br>
 
 # ¡Al plato! — Proyecto Unity Robótica 
 
