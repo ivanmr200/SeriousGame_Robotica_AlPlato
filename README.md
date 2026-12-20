@@ -3,7 +3,7 @@
 <br>
 <br>
 
-# ¡Al plato! — Proyecto Unity Robótica 
+# ¡Al Plato! — Proyecto Unity Robótica 
 
 ¡Al Plato! es un serious game 2D diseñado para la rehabilitación del miembro superior utilizando un robot UR10 en control de admitancia. Durante la partida, el paciente desplaza el plato moviendo el efector final del robot (o el ratón en modo simulado) para atrapar los ingredientes necesarios y completar distintas recetas, evitando los elementos incorrectos. El juego se divide en tres niveles de dificultad creciente, en los que aumentan tanto la resistencia física del robot (amortiguamiento c) como la exigencia cognitiva y de reflejos.
 
