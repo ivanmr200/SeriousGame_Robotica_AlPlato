@@ -38,7 +38,6 @@ Hace falta **Unity 6** (6000.0 LTS o posterior), instalado desde Unity Hub.
   1. Unity Hub → Add → Add project from disk → elegir la carpeta `AlPlato_Unity`.
   2. Abrirlo con Unity 6. La primera vez tarda unos minutos porque crea `Library/` y `ProjectSettings/`.
   3. Pulsar Play. El juego se monta solo en cualquier escena, sin arrastrar nada.
-  4. Para poder compilar un `.exe`, guardar la escena (Ctrl+S, por ejemplo `Assets/AlPlato/AlPlato.unity`) y añadirla en File → Build Profiles.
 
 **Opción B: meterlo en un proyecto que ya creado**
   1. Crear un proyecto nuevo con la plantilla 2D o seleccionar uno ya creado y copiar dentro la carpeta `Assets/AlPlato`.
