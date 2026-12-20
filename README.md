@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logoUA.jpg" alt="Logo UA" width="220" align="left" />
+  <img src="universidad-de-alicante-10.png" alt="Logo UA" width="170" align="left" />
   <img src="logo.png" alt="Logo ¡Al Plato!" width="150" align="right" />
   <img src="LOGO_MUIB.png" alt="Logo MUIB" width="240" />
 </p>
