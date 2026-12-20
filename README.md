@@ -57,7 +57,7 @@ En `%USERPROFILE%\AppData\LocalLow\DefaultCompany\<proyecto>\Sesiones` :
 - **`resumen_partidas.csv`**: una fila por partida (paciente, fecha, modo, nivel, c, receta, tiempo, errores, puntos, estrellas).
 - **`trayectoria_<paciente>_<fecha>_N<nivel>.csv`**: posición del asa, fuerza y posición del plato cada 20 ms, más los eventos (`acierto:tomate`, `error:platano`, `fuera_de_orden:queso`...).
 
-Los CSV usan `;` como separador, así que Excel en español los abre directamente.
+Los CSV usan `;` como separador, así que Excel los abre directamente.
 
 
 
