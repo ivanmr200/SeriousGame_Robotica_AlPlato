@@ -32,7 +32,9 @@ El juego cuenta con tres niveles que el terapeuta puede seleccionar y ajustar ma
 - Además un límite de seguridad: la partida termina sola a 2,5 veces el tiempo objetivo para no fatigar al paciente.
 
 ## **Cómo abrirlo**
-Hace falta **Unity 6** (6000.0 LTS o posterior), instalado desde Unity Hub.
+
+Hace falta **Unity 6** (6000.0 LTS o posterior), instalado desde Unity Hub y descargar la carpeta que se encuentra en OneDrive ya que el tamaño es muy grande para subirlo a github y a la entrega de Moodle.
+- Enlace: https://universidaddeburgos-my.sharepoint.com/:f:/g/personal/imr1010_alu_ubu_es/IgA9r_yg7P95RIl7AJI_hDPoAe90v8hO_mBmxnFJJwDkm90?e=tjq6Ji
 
 **Opción A: abrir la carpeta como proyecto**
   1. Unity Hub → Add → Add project from disk → elegir la carpeta `AlPlato_Unity`.
