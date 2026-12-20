@@ -13,7 +13,7 @@
   <img src="alplato.png" alt="Portada ¡Al plato!" width="700">
 </p>
 
-El repositorio contiene un pequeño vídeo (`AlPlato.mp4`) donde se muestra el funcionamiento del juego y el efecto del control de admitancia en los distintos niveles.
+El repositorio contiene un pequeño vídeo (`AlPlato.mp4`) donde se muestra el funcionamiento del juego y el efecto del control de admitancia en los distintos niveles (algunas partes está aumentada la velocidad para que no sea tan pesado de ver).
 
 ## Niveles de dificultad
 
